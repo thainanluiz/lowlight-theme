@@ -1,0 +1,21 @@
+{
+  "name": "lowlight-theme",
+  "displayName": "lowlight-theme",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Lowlight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Lowlight-color-theme.json"
+      }
+    ]
+  }
+}
